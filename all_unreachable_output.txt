@@ -1,0 +1,136 @@
+PS03 - RESCUE ROBOT
+============================================================
+
+WAREHOUSE GRID
+------------------------------------------------------------
+S # . . . . . .
+# . . . . . . .
+. . F . . . . .
+. . . . . . . .
+. . . . F . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . F
+
+============================================================
+HEURISTIC 1 - MANHATTAN DISTANCE
+============================================================
+
+Stage 1
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(2, 2): 4, (4, 4): 8, (7, 7): 14}
+Selected fire: (2, 2)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+Stage 2
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(4, 4): 8, (7, 7): 14}
+Selected fire: (4, 4)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+Stage 3
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(7, 7): 14}
+Selected fire: (7, 7)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+SIMULATION SUMMARY
+------------------------------------------------------------
+Complete route: [(0, 0)]
+Extinguishing order: []
+Fires extinguished: 0
+Unreachable fires: [(2, 2), (4, 4), (7, 7)]
+All fires reachable: False
+Total steps: 0
+Total movement cost: 0
+Total hazardous zones traversed: 0
+Total nodes explored: 3
+
+============================================================
+HEURISTIC 2 - RISK-AWARE HEURISTIC
+============================================================
+
+Stage 1
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(2, 2): 4, (4, 4): 8, (7, 7): 14}
+Selected fire: (2, 2)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+Stage 2
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(4, 4): 8, (7, 7): 14}
+Selected fire: (4, 4)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+Stage 3
+------------------------------------------------------------
+Starting position: (0, 0)
+Heuristic scores: {(7, 7): 14}
+Selected fire: (7, 7)
+Nodes explored: [(0, 0)]
+Number of nodes explored: 1
+Traversal path: UNREACHABLE
+Fire extinguished: []
+Steps taken: 0
+Hazardous zones traversed: 0
+Movement cost: 0
+
+SIMULATION SUMMARY
+------------------------------------------------------------
+Complete route: [(0, 0)]
+Extinguishing order: []
+Fires extinguished: 0
+Unreachable fires: [(2, 2), (4, 4), (7, 7)]
+All fires reachable: False
+Total steps: 0
+Total movement cost: 0
+Total hazardous zones traversed: 0
+Total nodes explored: 3
+
+============================================================
+PERFORMANCE COMPARISON
+============================================================
+Metric                           Manhattan  Risk-aware
+------------------------------------------------------------
+Fires extinguished                       0           0
+Total steps                              0           0
+Movement cost                            0           0
+Hazardous zones traversed                0           0
+Nodes explored                           3           3
+Unreachable fires                        3           3
+============================================================
